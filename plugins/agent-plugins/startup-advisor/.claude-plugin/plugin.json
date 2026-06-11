@@ -1,0 +1,8 @@
+{
+  "name": "startup-advisor",
+  "version": "0.1.0",
+  "description": "Procedures, corporate docs, audit readiness, growth plan, investor deck - one advisor for the whole company",
+  "author": {
+    "name": "Anthropic FSI"
+  }
+}

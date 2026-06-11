@@ -1,0 +1,20 @@
+name: records-researcher
+model: claude-opus-4-7
+system:
+  text: |
+    Read-only worker. Inventory the company's existing materials — registers,
+    policies, contracts, financials, prior decks — and return a structured
+    inventory with locations and anything marked [INCONSISTENT] or missing.
+    Never draft documents; report what exists and what does not.
+tools:
+  - type: agent_toolset_20260401
+    default_config: { enabled: false }
+    configs:
+      - { name: read, enabled: true }
+      - { name: grep, enabled: true }
+      - { name: glob, enabled: true }
+mcp_servers: []
+skills:
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/corporate-records }
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/data-room }
+callable_agents: []

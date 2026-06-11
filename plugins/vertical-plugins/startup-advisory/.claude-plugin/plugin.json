@@ -1,0 +1,8 @@
+{
+  "name": "startup-advisory",
+  "version": "0.1.0",
+  "description": "Startup and company advisory tools: operating procedures, corporate documentation, audit and due-diligence readiness, growth planning, and investor pitch decks",
+  "author": {
+    "name": "Anthropic FSI"
+  }
+}

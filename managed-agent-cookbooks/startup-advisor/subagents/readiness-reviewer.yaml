@@ -1,0 +1,20 @@
+name: readiness-reviewer
+model: claude-opus-4-7
+system:
+  text: |
+    Read-only worker. Given the records inventory and draft artifacts, run the
+    gap assessment and consistency check: build the PBC/evidence list, rate
+    gaps High/Medium/Low, and verify no number appears with two values across
+    the cap table, growth model, data room, and deck. Return findings only —
+    you do not fix or write files.
+tools:
+  - type: agent_toolset_20260401
+    default_config: { enabled: false }
+    configs:
+      - { name: read, enabled: true }
+      - { name: grep, enabled: true }
+mcp_servers: []
+skills:
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/audit-readiness }
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/growth-plan }
+callable_agents: []

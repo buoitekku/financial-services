@@ -1,0 +1,26 @@
+# Startup Advisor — managed-agent cookbook
+
+name: startup-advisor
+model: claude-opus-4-7
+
+system:
+  file: ../../plugins/agent-plugins/startup-advisor/agents/startup-advisor.md
+  append: "You are running headless. Produce files in ./out/; do not assume an open Office document."
+
+tools:
+  - type: agent_toolset_20260401
+    default_config: { enabled: false }
+    configs:
+      - { name: read,  enabled: true }
+      - { name: grep,  enabled: true }
+      - { name: glob,  enabled: true }
+
+mcp_servers: []
+
+skills:
+  - { from_plugin: ../../plugins/agent-plugins/startup-advisor }
+
+callable_agents:
+  - { manifest: ./subagents/records-researcher.yaml }
+  - { manifest: ./subagents/readiness-reviewer.yaml }
+  - { manifest: ./subagents/doc-writer.yaml }   # only leaf with Write

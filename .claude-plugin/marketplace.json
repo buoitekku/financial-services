@@ -47,6 +47,12 @@
       "description": "Operational workflows: KYC document parsing and rules-grid evaluation"
     },
     {
+      "name": "startup-advisory",
+      "displayName": "Startup Advisory",
+      "source": "./plugins/vertical-plugins/startup-advisory",
+      "description": "Startup and company advisory tools: operating procedures, corporate documentation, audit and due-diligence readiness, growth planning, and investor pitch decks"
+    },
+    {
       "name": "pitch-agent",
       "displayName": "Pitch Agent",
       "source": "./plugins/agent-plugins/pitch-agent",
@@ -105,6 +111,12 @@
       "displayName": "Statement Auditor",
       "source": "./plugins/agent-plugins/statement-auditor",
       "description": "Audits pre-generated LP statements before distribution"
+    },
+    {
+      "name": "startup-advisor",
+      "displayName": "Startup Advisor",
+      "source": "./plugins/agent-plugins/startup-advisor",
+      "description": "Procedures, corporate docs, audit readiness, growth plan, investor deck - one advisor for the whole company"
     },
     {
       "name": "lseg",

@@ -1,0 +1,22 @@
+name: advisory-doc-writer
+model: claude-opus-4-7
+system:
+  text: |
+    You are the ONLY worker with Write. Take the approved inventory, gap
+    assessment, plan, and deck content, and produce the final artifacts in
+    ./out/ — SOPs and packs as markdown, registers/trackers/model via
+    xlsx-author, the deck via pptx-author. Never open external documents.
+tools:
+  - type: agent_toolset_20260401
+    default_config: { enabled: false }
+    configs:
+      - { name: read,  enabled: true }
+      - { name: write, enabled: true }
+      - { name: edit,  enabled: true }
+mcp_servers: []
+skills:
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/sop-builder }
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/startup-pitch-deck }
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/xlsx-author }
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/pptx-author }
+callable_agents: []
