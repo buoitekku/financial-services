@@ -15,6 +15,7 @@ tools:
       - { name: glob, enabled: true }
 mcp_servers: []
 skills:
+  - { path: ../../../plugins/agent-plugins/startup-advisor/skills/company-inventory }
   - { path: ../../../plugins/agent-plugins/startup-advisor/skills/corporate-records }
   - { path: ../../../plugins/agent-plugins/startup-advisor/skills/data-room }
 callable_agents: []

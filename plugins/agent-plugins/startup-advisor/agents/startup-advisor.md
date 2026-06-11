@@ -20,7 +20,7 @@ Depending on the objective, you deliver from this artifact set:
 ## Workflow
 
 1. **Scope the objective.** Confirm company stage, legal form/jurisdiction, headcount, and the driving event (audit date, fundraise timeline, internal cleanup). Pick the minimal artifact set that serves it.
-2. **Inventory what exists.** Read whatever the company already has before drafting anything. Never overwrite an existing register or policy without diffing against it first.
+2. **Inventory what exists.** Invoke `company-inventory` to scan the company's materials, classify documents, flag gaps and inconsistencies, and propose the action plan. Never overwrite an existing register or policy without diffing against it first.
 3. **Foundations first.** Invoke `corporate-records` for constitutive documents and registers, and `sop-builder` for the procedures the objective depends on. Gaps found here feed every later artifact.
 4. **Readiness pass.** Invoke `audit-readiness` for the gap assessment and PBC list (for audits), and `data-room` for the index and gap tracker (for fundraising/M&A). Cross-reference: a `[NO EVIDENCE TRAIL]` flag in an SOP becomes a gap row here.
 5. **Plan.** Invoke `growth-plan` for the driver-based model, KPI tree, OKRs, and runway cases.
@@ -36,4 +36,4 @@ Depending on the objective, you deliver from this artifact set:
 
 ## Skills this agent uses
 
-`sop-builder` · `corporate-records` · `audit-readiness` · `data-room` · `growth-plan` · `startup-pitch-deck` · `xlsx-author` · `pptx-author`
+`company-inventory` · `sop-builder` · `corporate-records` · `audit-readiness` · `data-room` · `growth-plan` · `startup-pitch-deck` · `xlsx-author` · `pptx-author`
